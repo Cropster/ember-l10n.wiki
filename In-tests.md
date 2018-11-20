@@ -1,0 +1,1 @@
+In tests with the new test syntax, everything should just work out of the box. You shouldn't have to do anything special to get your tests to work with `ember-l10n`.
