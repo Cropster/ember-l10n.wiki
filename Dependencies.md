@@ -1,0 +1,2 @@
+ember-l10n uses [GNU gettext](https://www.gnu.org/software/gettext/) to convert from/to .po & .pot files.
+We try to install this for you when running any command that needs it - so you should normally not need to care about this.
