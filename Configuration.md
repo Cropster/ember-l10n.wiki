@@ -18,3 +18,15 @@ let app = new EmberAddon(defaults, {
 ```
 
 This uses [ember-cli-ifa](https://github.com/RuslanZavacky/ember-cli-ifa/) to get the asset map, in order to get the fingerprinted locale files.
+
+## Deactivating fingerprinting
+If you want to completely turn off fingerprinting, add this to your `config/environment.js`:
+
+```js
+// config/environment.js
+let ENV = {
+  ifa: { enabled: false }
+};
+```
+
+It will then load the locales normally from e.g. `/assets/locales/en.json`.
